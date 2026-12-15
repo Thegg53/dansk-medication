@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generated_at": "2026-12-07T18:55:33.384895+00:00",
+    "generated_at": "2026-12-15T01:11:35.591602+00:00",
     "source": "https://laegemiddelstyrelsen.dk/ftp-upload/AktuelleHaandkoebsLaegemidler.xlsx",
     "availability": "non-pharmacy",
     "disease_count": 47,
     "medication_count": 233,
-    "source_sha256": "5143faa0e472edb6caafc65f89093eb82db3a032a9b2549dcb0415007a0340af"
+    "source_sha256": "0242578aaa2f25840d40d95ef45db88099014a703180a175d8c7f5968aa9272c"
   },
   "diseases": {
     "constipation": [
